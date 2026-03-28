@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.dylib
+*.pyd
+build/
+dist/
+*.egg-info/
+.eggs/
+_engine_shim.py
+*.log
+.DS_Store
